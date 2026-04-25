@@ -1,0 +1,33 @@
+# Build directories
+build/
+dist/
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# Qt generated files
+Moc_*.cpp
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+.qmake.stash
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Executable
+emi-calculator
+emi-calculator.exe
